@@ -1,0 +1,39 @@
+{
+  "name": "pqs-verify",
+  "version": "0.1.0",
+  "description": "Verify x402 API endpoints before payment. Trust primitive for the agent economy.",
+  "main": "src/index.js",
+  "exports": {
+    ".": {
+      "import": "./src/index.mjs",
+      "require": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/",
+    "examples/",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node examples/basic.js"
+  },
+  "keywords": [
+    "pqs",
+    "x402",
+    "verification",
+    "trust",
+    "ai-agents",
+    "certificate-authority",
+    "machine-payments",
+    "agent-economy"
+  ],
+  "author": "Tom Smart",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/smartflowproai-lang/pqs-verify"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
